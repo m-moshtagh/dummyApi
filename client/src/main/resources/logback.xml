@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration debug="false" scan="false">
+    <property name="ROOT_LEVEL" value="WARN"/>
+    <property name="APP_VERSION" value="dev"/>
+    <property name="CLASS_NAME_LENGTH" value="40"/>
+
+    <property name="PATTERN" scope="context"
+              value="%date{yyyy-MM-dd'T'HH:mm:ss.SSS} %-7([%level]) requestId:[%-15(%mdc{requestId})] traceId:[%-32(%mdc{traceId})] spanId:[%-16(%mdc{spanId})] thread:[%-25.25(%thread)] channel:[%-15(%mdc{userIP})] client:[%-15(%mdc{clientIP})] app:[${APP_VERSION}] %logger{${CLASS_NAME_LENGTH}}.%method@%line:%n    %message%n%ex"/>
+
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${PATTERN}</pattern>
+        </encoder>
+    </appender>
+
+    <include resource="logback-http-logging.xml"/>
+
+    <root level="${ROOT_LEVEL}">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+</configuration>

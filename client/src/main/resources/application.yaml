@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: dummy-api-client
+  main:
+    # The client is a command-line style demo, not a web server.
+    web-application-type: none
+    banner-mode: off
+    log-startup-info: false
+
+logging:
+  level:
+    # Keep the client silent; the library's shared logback include enables
+    # only the HTTP_EXCHANGE phase/exception loggers.
+    root: WARN
+
+client:
+  base-url: http://localhost:8080
+
+demo:
+  # Set to false to start the client without running the demo calls.
+  enabled: true
+
+http-logging:
+  enabled: true
+  rest-template-enabled: true
+  rest-client-enabled: true
+  web-client-enabled: true
+  include-request-headers: true
+  include-response-headers: true
+  include-request-body: true
+  include-response-body: true
+  max-body-size: 10240
