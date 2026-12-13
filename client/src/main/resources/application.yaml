@@ -30,3 +30,4 @@ http-logging:
   include-request-body: true
   include-response-body: true
   max-body-size: 10240
+  pretty-json: true
