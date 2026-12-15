@@ -1,6 +1,6 @@
 package com.dogigiri.dummyapi.client.config;
 
-import com.company.httplogging.spring.HttpLoggingRestClientCustomizer;
+import com.tosan.tools.logger.spring.client.restclient.HttpLoggingRestClientCustomizer;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.web.client.RestTemplateBuilder;
 import org.springframework.context.annotation.Bean;

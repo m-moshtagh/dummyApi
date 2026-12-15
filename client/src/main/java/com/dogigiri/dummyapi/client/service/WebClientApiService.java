@@ -1,6 +1,6 @@
 package com.dogigiri.dummyapi.client.service;
 
-import com.company.httplogging.core.HttpLogDto;
+import com.tosan.tools.logger.core.dto.HttpLogDto;
 import com.dogigiri.dummyapi.client.dto.CreateItemRequest;
 import com.dogigiri.dummyapi.client.dto.GreetingDto;
 import com.dogigiri.dummyapi.client.dto.ItemDto;

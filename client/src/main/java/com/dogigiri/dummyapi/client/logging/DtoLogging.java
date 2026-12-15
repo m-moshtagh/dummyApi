@@ -1,7 +1,7 @@
 package com.dogigiri.dummyapi.client.logging;
 
-import com.company.httplogging.core.HttpLogDto;
-import com.company.httplogging.core.HttpLogDtoContext;
+import com.tosan.tools.logger.core.dto.HttpLogDto;
+import com.tosan.tools.logger.core.dto.HttpLogDtoContext;
 import com.dogigiri.dummyapi.client.dto.ApiError;
 
 import java.lang.reflect.Type;

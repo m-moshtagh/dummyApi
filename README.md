@@ -107,7 +107,7 @@ The `RestTemplate`/`RestClient` services keep the NDJSON stream as raw `String`;
 
 ## HTTP logging
 
-The client depends on `com.company.logging:http-logging-spring-boot-starter`. `HttpClientConfig` injects Boot-managed `RestTemplateBuilder`, `RestClient.Builder` and `WebClient.Builder` beans, so the starter's customizers instrument all three clients automatically. Constructing clients with `new RestTemplateBuilder()`, `RestClient.builder()` or `WebClient.builder()` directly would bypass those customizers.
+The client depends on `com.tosan.tools.client-logger:http-client-logger-spring-boot-starter`. `HttpClientConfig` injects Boot-managed `RestTemplateBuilder`, `RestClient.Builder` and `WebClient.Builder` beans, so the starter's customizers instrument all three clients automatically. Constructing clients with `new RestTemplateBuilder()`, `RestClient.builder()` or `WebClient.builder()` directly would bypass those customizers.
 
 Every outbound exchange emits four readable lines on dedicated loggers, plus a structured exception line on failures:
 
